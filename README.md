@@ -1,3 +1,5 @@
+> **Here from BSides London 2026?** Slide-by-slide sources, the demo code and answers to the talk's questions are in [`talk/`](talk/README.md).
+>
 > **Want to measure this on your own agent?** The harness is packaged as an
 > installable eval with a six-model leaderboard:
 > [`pip install ungrounded`](https://github.com/Taran-Douley/ungrounded)
